@@ -1,39 +1,64 @@
 <div align="center">
-  <img src="./Profile%20Banner.png" alt="Arpita Developer Banner" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+    <img src="./assets/header-dark.svg" alt="Arpita Pandey — Aspiring Software Development Engineer" width="100%">
+  </picture>
+</div>
+
+<div align="center">
+  <a href="https://github.com/arpitaX166">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=B.Tech+CSE+%40+VIT+Bhopal+%C2%B7+Open+to+SDE+Internships;Java+%C2%B7+C%2B%2B+%C2%B7+React+%C2%B7+Node.js+%C2%B7+SQL;Ex-Research+Intern+%40+Negentro+AI;NPTEL+IoT+Elite+%2B+Silver+(80%25)+%C2%B7+Building+Daily" alt="Dynamic typing tagline">
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/arpita-pandey-55a574242"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:pandeyarpita878@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://leetcode.com/u/xEiKdnCe1N/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+  <img src="https://komarev.com/ghpvc/?username=arpitaX166&label=Profile%20Views&color=38bdf8&style=for-the-badge" alt="Profile Views">
+</p>
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/switzerland-coding-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/switzerland-coding-light.gif">
+  <img align="right" width="350" src="./assets/switzerland-coding-dark.gif" alt="Arpita coding on a bench in Switzerland">
+</picture>
+
+### **About Me**
+
+I'm **Arpita Pandey**, a Computer Science undergraduate at **VIT Bhopal** focused on building strong software engineering fundamentals across **Java, C++, Full-Stack Web Development, and SQL**.
+
+- **Previous Role:** Research Intern at **Negentro AI** (Aug 2026) — structured research, literature reviews, and data synthesis alongside engineering & product teams.
+- **Core Focus:** Strengthening Data Structures & Algorithms, clean OOP design, and building practical React/Node.js & Java applications.
+- **Certification Highlight:** **NPTEL Elite + Silver (80%)** in *Introduction to Internet of Things* (IIT Kharagpur).
+- **Based in:** Bhopal, India · **Open to:** SDE Internships & Open Source Collaborations.
+
+<br clear="both">
+
+---
+
+### **Live SDE Snapshot**
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sde-terminal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sde-terminal-light.svg">
+    <img src="./assets/sde-terminal-dark.svg" alt="Dynamic SDE Live Snapshot Terminal" width="96%">
+  </picture>
 </div>
 
 ---
 
-<img align="right" width="370" src="./switzerland-coding.png" alt="Arpita coding on a bench in Switzerland">
+### **Featured Projects**
 
-### **About Me**
-
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Arpita"
-        self.role = "CS Student | Aspiring Software Engineer"
-        self.education = "B.Tech Computer Science @ VIT Bhopal"
-        self.interests = [
-            "Java & C++ Programming",
-            "Data Structures & Algorithms",
-            "Web Development (React & Node.js)",
-            "Open Source Learning",
-            "AI & Emerging Tech"
-        ]
-
-    def current_focus(self):
-        return {
-            "learning": "DSA, Full-Stack Web Dev & Core CS",
-            "building": "Small Java, React & Node.js projects",
-            "exploring": "Research, Problem Solving & Open Source"
-        }
-
-    def goal(self):
-        return "Keep learning every day and build meaningful things"
-```
-
-<br clear="both">
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **[`todolist_java`](https://github.com/arpitaX166/todolist_java)** | `Java` · `MySQL` · `JDBC` | Database-backed To-Do List application demonstrating OOP structure and relational persistence via MySQL Connector/J |
+| **[`oss-audit-24bce11285`](https://github.com/arpitaX166/oss-audit-24bce11285)** | `Shell` · `Linux` · `Open Source` | VITyarthi open-source project featuring modular automation scripts (`disk_auditor.sh`, `log_analyzer.sh`, `software_inspector.sh`) |
+| **[`docs`](https://github.com/arpitaX166/docs)** | `MDX` · `Documentation` | Structured technical documentation portal built with clean navigation and quickstart guides |
 
 ---
 
@@ -48,99 +73,75 @@ class Developer:
 
 ---
 
-### **What I'm Learning & Building**
-
-- Practicing Data Structures & Algorithms in Java and C++ on [LeetCode](https://leetcode.com/u/xEiKdnCe1N/)
-- Learning full-stack web development basics with React, Node.js, and Express
-- Building beginner-friendly Java and web projects step by step
-- Exploring open-source contribution workflows and research
-
----
-
 ### **Experience**
 
-| Role | Organization | Duration | Highlights |
-|---|---|---|---|
-| **Research Intern** | Negentro AI (Inforavium Technologies Pvt. Ltd.) | Aug 2026 (2 months) | Structured research, literature reviews, market & competitor analysis, data synthesis, and collaborating with engineering, product & growth teams |
+**Research Intern — Negentro AI (Inforavium Technologies Pvt. Ltd.)** · *Aug 2026 (2 months)*
+- Conducted structured technical research, literature reviews, and market/competitor analysis to support AI product initiatives.
+- Synthesized research findings into concise briefs and reports for data-driven decisions.
+- Collaborated cross-functionally with engineering, product, and growth teams in a fast-paced startup environment.
 
 ---
 
-### **Certifications**
+### **Education & Certifications**
 
-| Certification | Issuer | Date | Details |
-|---|---|---|---|
-| **Introduction to Internet of Things** | NPTEL — IIT Kharagpur | Jul–Oct 2026 | Elite · Silver Medal (80%) |
-| **Programming in Java** | VITyarthi (VIT Bhopal University) | Nov 2025 | [Verify](https://vityarthi.com/certificate/mkGXnVa83JH0) |
-| **Fundamentals of AI and ML** | VITyarthi (VIT Bhopal University) | Apr 2025 | Completed with assignments & quizzes |
+**B.Tech in Computer Science & Engineering** — *VIT Bhopal University*
+
+| Certification | Issuer | Date | Credential / Highlights |
+| :--- | :--- | :--- | :--- |
+| **Introduction to Internet of Things** | NPTEL — IIT Kharagpur | Jul–Oct 2026 | Elite · Silver Medal (**80%**) |
+| **Programming in Java** | VITyarthi (VIT Bhopal) | Nov 2025 | [Verify Certificate](https://vityarthi.com/certificate/mkGXnVa83JH0) |
+| **Fundamentals of AI and ML** | VITyarthi (VIT Bhopal) | Apr 2025 | Completed coursework & assessments |
 | **MATLAB Onramp** | MathWorks Training Services | Aug 2024 | 100% completion |
-
----
-
-### **GitHub Analytics**
-
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=arpitaX166&show_icons=true&theme=transparent&hide_border=true&title_color=e8a4c6&icon_color=c984c9" height="175" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=arpitaX166&layout=compact&theme=transparent&hide_border=true&title_color=e8a4c6" height="175" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=arpitaX166&theme=transparent&hide_border=true&ring=e8a4c6&fire=f4a7c3&currStreakLabel=e8a4c6" />
-</div>
 
 ---
 
 ### **LeetCode Progress**
 
+<sub>Auto-synced from LeetCode every 6 hours — click to view profile.</sub>
+
 <div align="center">
   <a href="https://leetcode.com/u/xEiKdnCe1N/">
     <picture>
-      <source media="(prefers-color-scheme: dark)"
-              srcset="https://leetcard.jacoblin.cool/xEiKdnCe1N?theme=unicorn&font=Nunito">
-      <source media="(prefers-color-scheme: light)"
-              srcset="https://leetcard.jacoblin.cool/xEiKdnCe1N?theme=light&font=Nunito">
-      <img alt="Arpita's LeetCode Stats"
-           src="https://leetcard.jacoblin.cool/xEiKdnCe1N?theme=unicorn&font=Nunito" width="460">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/leetcode-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/leetcode-light.svg">
+      <img src="./assets/leetcode-dark.svg" alt="Arpita Pandey LeetCode Progress" width="88%">
     </picture>
   </a>
 </div>
 
 ---
 
-### **3D Contribution Garden**
+### **GitHub Analytics**
+
+<div align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=arpitaX166&show_icons=true&theme=transparent&hide_border=true&title_color=38bdf8&icon_color=a78bfa&text_color=94a3b8" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=arpitaX166&layout=compact&theme=transparent&hide_border=true&title_color=38bdf8&text_color=94a3b8" height="175" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=arpitaX166&theme=transparent&hide_border=true&ring=38bdf8&fire=a78bfa&currStreakLabel=38bdf8&sideLabels=94a3b8&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=64748b" alt="GitHub Streak" />
+</div>
+
+---
+
+### **3D Contribution Graph**
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="./profile-3d-contrib/floral-dark.svg">
-    <source media="(prefers-color-scheme: light)"
-            srcset="./profile-3d-contrib/floral-light.svg">
-    <img alt="3D Floral Contribution Graph"
-         src="./profile-3d-contrib/floral-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/techie-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/techie-light.svg">
+    <img src="./profile-3d-contrib/techie-dark.svg" alt="3D Techie Contribution Graph" width="100%">
   </picture>
 </div>
 
 ---
 
-### **Let's Connect**
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arpita-pandey-55a574242)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pandeyarpita878@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/xEiKdnCe1N/)
+<sub><b>Arpita Pandey</b> · "Open source is about building bridges, not walls."</sub>
 
-</div>
+<br>
 
----
-
-<div align="center">
-
-_"Open source is about building bridges, not walls."_
-
-![Profile Views](https://komarev.com/ghpvc/?username=arpitaX166&label=Profile%20Views&color=e8a4c6&style=for-the-badge)
-
-**Thanks for visiting! Star my repos if you find them helpful.**
-
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
+<sub>Always happy to connect about software engineering, internships, or open-source ideas — <a href="mailto:pandeyarpita878@gmail.com">pandeyarpita878@gmail.com</a></sub>
 
 </div>

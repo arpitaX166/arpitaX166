@@ -1,0 +1,28 @@
+{
+  "leetcode": {
+    "total_solved": 0,
+    "total_questions": 4157,
+    "easy_solved": 0,
+    "easy_total": 983,
+    "medium_solved": 0,
+    "medium_total": 2168,
+    "hard_solved": 0,
+    "hard_total": 1006,
+    "streak": 0,
+    "active_days": 0,
+    "ranking": null,
+    "ok": true
+  },
+  "leetcode_recent_count": 0,
+  "github": {
+    "public_repos": 5,
+    "followers": 0,
+    "latest_repo": "todolist_java",
+    "top_languages": [
+      "Java",
+      "Shell",
+      "MDX"
+    ],
+    "ok": false
+  }
+}

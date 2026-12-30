@@ -1,0 +1,37 @@
+name: Sync Live LeetCode & SDE Stats
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate live LeetCode & SDE SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: arpitaX166
+          LEETCODE_USER: xEiKdnCe1N
+          OUT_DIR: assets
+        run: python3 .github/scripts/sync_profile.py
+
+      - name: Commit & Push if changed
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add assets/leetcode-dark.svg assets/leetcode-light.svg assets/sde-terminal-dark.svg assets/sde-terminal-light.svg assets/stats-snapshot.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync live LeetCode & SDE stats [skip ci]"
+            git push
+          fi

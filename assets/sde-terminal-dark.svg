@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 264" width="820" height="264" role="img" aria-label="Dynamic SDE Live Snapshot">
+  <defs>
+    <clipPath id="termClip">
+      <rect width="820" height="264" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .blink { animation: cur 1.05s steps(2, start) infinite; }
+      .fade-1 { opacity: 0; animation: fadeIn 0.5s ease 0.1s forwards; }
+      .fade-2 { opacity: 0; animation: fadeIn 0.5s ease 0.35s forwards; }
+      .fade-3 { opacity: 0; animation: fadeIn 0.5s ease 0.6s forwards; }
+      .fade-4 { opacity: 0; animation: fadeIn 0.5s ease 0.85s forwards; }
+      .fade-5 { opacity: 0; animation: fadeIn 0.5s ease 1.1s forwards; }
+      .live-dot { animation: pulse 2s ease-in-out infinite; }
+      @keyframes cur { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+      @keyframes fadeIn { to { opacity: 1; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#termClip)">
+    <rect width="820" height="264" rx="14" fill="#0d1117" stroke="#1e293b" stroke-width="1.5"/>
+    <rect width="820" height="38" fill="#161b22"/>
+    <line x1="0" y1="38" x2="820" y2="38" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Window controls -->
+    <circle cx="22" cy="19" r="5.5" fill="#f87171"/>
+    <circle cx="40" cy="19" r="5.5" fill="#fbbf24"/>
+    <circle cx="58" cy="19" r="5.5" fill="#34d399"/>
+    <text x="410" y="23.5" text-anchor="middle" class="mono" font-size="12" fill="#94a3b8">arpita@vit-bhopal ~ sde-status --live</text>
+
+    <!-- Live pill -->
+    <circle class="live-dot" cx="742" cy="19" r="4" fill="#34d399"/>
+    <text x="754" y="23" class="mono" font-size="10.5" fill="#94a3b8">SYNCED</text>
+
+    <!-- Terminal output -->
+    <text x="26" y="68" class="mono" font-size="13" fill="#f472b6">$<tspan fill="#e2e8f0"> fetch-profile --role sde --format json</tspan></text>
+
+    <g class="fade-1">
+      <text x="26" y="96" class="mono" font-size="13" fill="#94a3b8">{</text>
+      <text x="48" y="118" class="mono" font-size="13" fill="#38bdf8">"candidate"<tspan fill="#94a3b8">: </tspan><tspan fill="#34d399">"Arpita Pandey · B.Tech CSE @ VIT Bhopal"</tspan><tspan fill="#94a3b8">,</tspan></text>
+    </g>
+
+    <g class="fade-2">
+      <text x="48" y="140" class="mono" font-size="13" fill="#38bdf8">"experience"<tspan fill="#94a3b8">: </tspan><tspan fill="#34d399">"Research Intern @ Negentro AI (Aug 2026)"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="48" y="162" class="mono" font-size="13" fill="#38bdf8">"core_stack"<tspan fill="#94a3b8">: </tspan><tspan fill="#94a3b8">[</tspan><tspan fill="#34d399">"Java", "C++", "React", "Node.js", "SQL"</tspan><tspan fill="#94a3b8">],</tspan></text>
+    </g>
+
+    <g class="fade-3">
+      <text x="48" y="184" class="mono" font-size="13" fill="#38bdf8">"public_repos"<tspan fill="#94a3b8">: </tspan><tspan fill="#a78bfa">5</tspan><tspan fill="#94a3b8">,  </tspan><tspan fill="#38bdf8">"leetcode_solved"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#a78bfa">0</tspan><tspan fill="#94a3b8">,  </tspan><tspan fill="#38bdf8">"latest_repo"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#34d399">"todolist_java"</tspan><tspan fill="#94a3b8">,</tspan></text>
+    </g>
+
+    <g class="fade-4">
+      <text x="48" y="206" class="mono" font-size="13" fill="#38bdf8">"repo_languages"<tspan fill="#94a3b8">: </tspan><tspan fill="#94a3b8">[</tspan><tspan fill="#34d399">"Java", "Shell", "MDX"</tspan><tspan fill="#94a3b8">],</tspan></text>
+      <text x="48" y="228" class="mono" font-size="13" fill="#38bdf8">"availability"<tspan fill="#94a3b8">: </tspan><tspan fill="#34d399">"Open to SDE Internships &amp; Collaborations"</tspan></text>
+    </g>
+
+    <g class="fade-5">
+      <text x="26" y="250" class="mono" font-size="13" fill="#94a3b8">}  <tspan fill="#38bdf8">#</tspan> updated 30 Dec 2026 · 16:50 UTC<tspan class="blink" fill="#38bdf8"> ▋</tspan></text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+[
+  {
+    "type": "normal",
+    "fileName": "techie-light.svg",
+    "backgroundColor": "#ffffff",
+    "foregroundColor": "#0f172a",
+    "strongColor": "#0284c7",
+    "weakColor": "#64748b",
+    "radarColor": "#7c3aed",
+    "growingAnimation": true,
+    "contribColors": [
+      "#eef2ff",
+      "#bae6fd",
+      "#60a5fa",
+      "#6366f1",
+      "#7c3aed"
+    ]
+  },
+  {
+    "type": "normal",
+    "fileName": "techie-dark.svg",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#e2e8f0",
+    "strongColor": "#38bdf8",
+    "weakColor": "#94a3b8",
+    "radarColor": "#a78bfa",
+    "growingAnimation": true,
+    "contribColors": [
+      "#161f33",
+      "#1d4ed8",
+      "#38bdf8",
+      "#818cf8",
+      "#a78bfa"
+    ]
+  }
+]
