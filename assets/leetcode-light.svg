@@ -87,5 +87,5 @@
   <!-- Footer -->
   <line x1="28" y1="186" x2="652" y2="186" stroke="#cbd5e1" stroke-width="1"/>
   <text x="28" y="205" class="mono" font-size="10.5" fill="#475569">Auto-synced every 6h · Ready for new solves</text>
-  <text x="652" y="205" text-anchor="end" class="mono" font-size="10" fill="#475569">Synced 30 Dec 2026 · 16:50 UTC</text>
+  <text x="652" y="205" text-anchor="end" class="mono" font-size="10" fill="#475569">Synced 30 Dec 2026 · 16:59 UTC</text>
 </svg>

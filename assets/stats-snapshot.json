@@ -17,12 +17,12 @@
   "github": {
     "public_repos": 5,
     "followers": 0,
-    "latest_repo": "todolist_java",
+    "latest_repo": "docs",
     "top_languages": [
-      "Java",
+      "MDX",
       "Shell",
-      "MDX"
+      "Java"
     ],
-    "ok": false
+    "ok": true
   }
 }
