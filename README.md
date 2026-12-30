@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="./Profile%20Banner.png" alt="Arpita Floral Banner" width="100%">
+  <img src="./Profile%20Banner.png" alt="Arpita Developer Banner" width="100%">
 </div>
 
 ---
 
-<img align="right" width="370" src="./beach-coding.png" alt="Arpita coding by the beach">
+<img align="right" width="370" src="./switzerland-coding.png" alt="Arpita coding on a bench in Switzerland">
 
 ### **About Me**
 
