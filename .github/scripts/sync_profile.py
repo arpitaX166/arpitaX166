@@ -358,7 +358,7 @@ def render_sde_terminal_svg(gh: dict, lc: dict, synced_at: str, dark: bool) -> s
 
     <g class="fade-2">
       <text x="40" y="144" class="mono" font-size="14" fill="{key_c}">"intern"<tspan fill="{muted}">: </tspan><tspan fill="{str_c}">"Negentro AI (Research)"</tspan><tspan fill="{muted}">,</tspan></text>
-      <text x="40" y="168" class="mono" font-size="14" fill="{key_c}">"stack"<tspan fill="{muted}">: </tspan><tspan fill="{muted}">[</tspan><tspan fill="{str_c}">"Java","C++","React","Node"</tspan><tspan fill="{muted}">],</tspan></text>
+      <text x="40" y="168" class="mono" font-size="14" fill="{key_c}">"stack"<tspan fill="{muted}">: </tspan><tspan fill="{muted}">[</tspan><tspan fill="{str_c}">"Java","Python","React","Node"</tspan><tspan fill="{muted}">],</tspan></text>
     </g>
 
     <g class="fade-3">

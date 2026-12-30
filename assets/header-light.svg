@@ -73,11 +73,11 @@
     </g>
 
     <g text-anchor="middle">
-      <text x="440" y="102" class="mono" font-size="19" font-weight="600" fill="#0284c7" letter-spacing="1.2">&lt;arpitaX166 /&gt;<tspan class="blink" fill="#7c3aed"> _</tspan></text>
-      <text x="440" y="172" class="sans" font-size="68" font-weight="800" fill="#0f172a" letter-spacing="-1.2">Arpita Pandey</text>
-      <rect x="290" y="192" width="300" height="3.2" rx="1.6" fill="url(#accentGradL)" opacity="0.92"/>
-      <text x="440" y="230" class="sans" font-size="22.5" font-weight="600" fill="#334155" letter-spacing="0.2">B.Tech CSE @ VIT Bhopal · Aspiring SDE</text>
-      <text x="440" y="266" class="mono" font-size="18" font-weight="500" fill="#475569" letter-spacing="0.6">Java · C++ · React · Node.js · SQL</text>
+      <text x="440" y="98" class="mono" font-size="19" font-weight="600" fill="#0284c7" letter-spacing="1.2">&lt;arpitaX166 /&gt;<tspan class="blink" fill="#7c3aed"> _</tspan></text>
+      <text x="440" y="164" class="sans" font-size="68" font-weight="800" fill="#0f172a" letter-spacing="-1.2">Arpita Pandey</text>
+      <rect x="290" y="194" width="300" height="3.2" rx="1.6" fill="url(#accentGradL)" opacity="0.92"/>
+      <text x="440" y="232" class="sans" font-size="22.5" font-weight="600" fill="#334155" letter-spacing="0.3">B.Tech CSE · Aspiring SDE</text>
+      <text x="440" y="267" class="mono" font-size="18" font-weight="500" fill="#475569" letter-spacing="0.6">Java · Python · React · Node.js · SQL</text>
     </g>
 
     <rect x="0.75" y="0.75" width="878.5" height="298.5" rx="19.5" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>

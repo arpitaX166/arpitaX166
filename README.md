@@ -8,7 +8,7 @@
 
 <div align="center">
   <a href="https://github.com/arpitaX166">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1100&color=38BDF8&center=true&vCenter=true&width=440&height=40&lines=B.Tech+CSE+%40+VIT+Bhopal;Java+%C2%B7+C%2B%2B+%C2%B7+React+%C2%B7+Node.js;Ex-Research+Intern+%40+Negentro+AI;NPTEL+IoT+Elite+%2B+Silver+(80%25)" alt="Dynamic typing tagline">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1100&color=38BDF8&center=true&vCenter=true&width=440&height=40&lines=B.Tech+CSE+%C2%B7+Aspiring+SDE;Java+%C2%B7+Python+%C2%B7+React+%C2%B7+Node.js;Ex-Research+Intern+%40+Negentro+AI;NPTEL+IoT+Elite+%2B+Silver+(80%25)" alt="Dynamic typing tagline">
   </a>
 </div>
 
@@ -23,7 +23,7 @@
 
 ### **About Me**
 
-I'm **Arpita Pandey**, a Computer Science undergraduate at **VIT Bhopal** focused on building strong software engineering fundamentals across **Java, C++, Full-Stack Web Development, and SQL**.
+I'm **Arpita Pandey**, a Computer Science undergraduate focused on building strong software engineering fundamentals across **Java, Python, Full-Stack Web Development, and SQL**.
 
 - **Previous Role:** Research Intern at **Negentro AI** (Aug 2026) — technical research, literature reviews, and data synthesis with engineering & product teams.
 - **Core Focus:** Data Structures & Algorithms, clean OOP design, and practical React/Node.js & Java projects.
@@ -31,11 +31,7 @@ I'm **Arpita Pandey**, a Computer Science undergraduate at **VIT Bhopal** focuse
 - **Based in:** Bhopal, India · **Open to:** SDE Internships & Open Source.
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/switzerland-coding-dark.gif">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/switzerland-coding-light.gif">
-    <img src="./assets/switzerland-coding-dark.gif" alt="Arpita coding on a bench in Switzerland" width="380">
-  </picture>
+  <img src="./assets/study-lamp.png" alt="Arpita studying at her desk in warm lamp light" width="420">
 </div>
 
 ---
@@ -66,7 +62,7 @@ I'm **Arpita Pandey**, a Computer Science undergraduate at **VIT Bhopal** focuse
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) |
+| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) |
 | **Web Dev** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) |
 | **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge) |
@@ -84,13 +80,13 @@ I'm **Arpita Pandey**, a Computer Science undergraduate at **VIT Bhopal** focuse
 
 ### **Education & Certifications**
 
-**B.Tech in Computer Science & Engineering** — *VIT Bhopal University*
+**B.Tech in Computer Science & Engineering**
 
 | Certification | Issuer | Date | Highlights |
 | :--- | :--- | :--- | :--- |
 | **Intro to Internet of Things** | NPTEL — IIT Kharagpur | Jul–Oct 2026 | Elite · Silver (**80%**) |
-| **Programming in Java** | VITyarthi (VIT Bhopal) | Nov 2025 | [Verify](https://vityarthi.com/certificate/mkGXnVa83JH0) |
-| **Fundamentals of AI and ML** | VITyarthi (VIT Bhopal) | Apr 2025 | Coursework & quizzes |
+| **Programming in Java** | VITyarthi | Nov 2025 | [Verify](https://vityarthi.com/certificate/mkGXnVa83JH0) |
+| **Fundamentals of AI and ML** | VITyarthi | Apr 2025 | Coursework & quizzes |
 | **MATLAB Onramp** | MathWorks | Aug 2024 | 100% complete |
 
 ---
