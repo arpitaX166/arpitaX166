@@ -26,5 +26,6 @@ jobs:
           git add -A profile-3d-contrib
           if ! git diff --cached --quiet; then
             git commit -m "chore: update 3D techie contribution graph [skip ci]"
+            git pull --rebase origin main
             git push
           fi

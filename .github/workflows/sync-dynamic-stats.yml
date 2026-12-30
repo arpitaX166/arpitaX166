@@ -33,5 +33,6 @@ jobs:
           git add assets/leetcode-dark.svg assets/leetcode-light.svg assets/sde-terminal-dark.svg assets/sde-terminal-light.svg assets/stats-snapshot.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: sync live LeetCode & SDE stats [skip ci]"
+            git pull --rebase origin main
             git push
           fi
