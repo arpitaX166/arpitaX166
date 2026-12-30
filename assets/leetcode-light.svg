@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="680" height="220" role="img" aria-label="Arpita Pandey LeetCode Progress">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 274" width="520" height="274" role="img" aria-label="Arpita Pandey LeetCode Progress">
   <defs>
     <linearGradient id="lcBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"/>
@@ -12,15 +12,15 @@
       .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       .ring-anim {
-        stroke-dasharray: 301.59;
-        stroke-dashoffset: 301.59;
+        stroke-dasharray: 289.03;
+        stroke-dashoffset: 289.03;
         animation: fillRing 1.4s ease-out forwards;
       }
       .bar-anim-e { animation: growE 1.0s ease-out forwards; }
       .bar-anim-m { animation: growM 1.2s ease-out forwards; }
       .bar-anim-h { animation: growH 1.4s ease-out forwards; }
       .live-dot { animation: pulse 2s ease-in-out infinite; }
-      @keyframes fillRing { to { stroke-dashoffset: 289.53; } }
+      @keyframes fillRing { to { stroke-dashoffset: 277.47; } }
       @keyframes growE { from { width: 0; } to { width: 0; } }
       @keyframes growM { from { width: 0; } to { width: 0; } }
       @keyframes growH { from { width: 0; } to { width: 0; } }
@@ -28,64 +28,57 @@
     </style>
   </defs>
 
-  <rect x="0.75" y="0.75" width="678.5" height="218.5" rx="16" fill="url(#lcBg)" stroke="#cbd5e1" stroke-width="1.5"/>
-  <rect x="0" y="0" width="680" height="3" rx="1.5" fill="url(#lcRing)"/>
+  <rect x="0.75" y="0.75" width="518.5" height="272.5" rx="16" fill="url(#lcBg)" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="520" height="3.5" rx="1.75" fill="url(#lcRing)"/>
 
   <!-- Header (NO raw random LeetCode handle displayed) -->
-  <text x="28" y="38" class="sans" font-size="18" font-weight="700" fill="#0f172a">LeetCode Progress</text>
-  <text x="195" y="38" class="sans" font-size="13" fill="#475569">·  Arpita Pandey</text>
+  <text x="24" y="38" class="sans" font-size="19" font-weight="700" fill="#0f172a">LeetCode Progress</text>
+  <rect x="404" y="18" width="92" height="28" rx="14" fill="#eef2ff" stroke="#cbd5e1" stroke-width="1"/>
+  <circle class="live-dot" cx="422" cy="32" r="4.5" fill="#059669"/>
+  <text x="434" y="36.5" class="mono" font-size="11.5" font-weight="600" fill="#0f172a">SYNCED</text>
 
-  <!-- Live Sync Badge -->
-  <rect x="524" y="19" width="130" height="26" rx="13" fill="#eef2ff" stroke="#cbd5e1" stroke-width="1"/>
-  <circle class="live-dot" cx="541" cy="32" r="4" fill="#059669"/>
-  <text x="553" y="36" class="mono" font-size="10.5" fill="#0f172a">AUTO-SYNC ON</text>
-
-  <!-- Animated Radial Ring -->
-  <g transform="translate(96, 118)">
-    <circle cx="0" cy="0" r="48" fill="none" stroke="#e2e8f0" stroke-width="10"/>
-    <circle class="ring-anim" cx="0" cy="0" r="48" fill="none" stroke="url(#lcRing)" stroke-width="10" stroke-linecap="round" transform="rotate(-90)"/>
-    <text x="0" y="4" text-anchor="middle" class="sans" font-size="28" font-weight="800" fill="#0f172a">0</text>
-    <text x="0" y="23" text-anchor="middle" class="mono" font-size="10.5" fill="#475569">SOLVED · LIVE</text>
+  <!-- Left: Animated Radial Ring -->
+  <g transform="translate(88, 122)">
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#e2e8f0" stroke-width="10"/>
+    <circle class="ring-anim" cx="0" cy="0" r="46" fill="none" stroke="url(#lcRing)" stroke-width="10" stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="5" text-anchor="middle" class="sans" font-size="29" font-weight="800" fill="#0f172a">0</text>
+    <text x="0" y="24" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#475569">SOLVED · LIVE</text>
   </g>
 
-  <!-- Difficulty Bars -->
-  <g transform="translate(182, 78)">
-    <!-- Easy -->
-    <text x="0" y="12" class="sans" font-size="13" font-weight="600" fill="#059669">Easy</text>
-    <text x="240" y="12" text-anchor="end" class="mono" font-size="12" fill="#475569">0 / 983</text>
-    <rect x="0" y="20" width="240" height="8" rx="4" fill="#e2e8f0"/>
-    <rect class="bar-anim-e" x="0" y="20" width="0" height="8" rx="4" fill="#059669"/>
+  <!-- Right: Spacious Difficulty Bars -->
+  <g transform="translate(190, 74)">
+    <text x="0" y="13" class="sans" font-size="14" font-weight="700" fill="#059669">Easy</text>
+    <text x="304" y="13" text-anchor="end" class="mono" font-size="13" fill="#475569">0 / 983</text>
+    <rect x="0" y="22" width="304" height="9" rx="4.5" fill="#e2e8f0"/>
+    <rect class="bar-anim-e" x="0" y="22" width="0" height="9" rx="4.5" fill="#059669"/>
 
-    <!-- Medium -->
-    <text x="0" y="48" class="sans" font-size="13" font-weight="600" fill="#d97706">Medium</text>
-    <text x="240" y="48" text-anchor="end" class="mono" font-size="12" fill="#475569">0 / 2168</text>
-    <rect x="0" y="56" width="240" height="8" rx="4" fill="#e2e8f0"/>
-    <rect class="bar-anim-m" x="0" y="56" width="0" height="8" rx="4" fill="#d97706"/>
+    <text x="0" y="54" class="sans" font-size="14" font-weight="700" fill="#d97706">Medium</text>
+    <text x="304" y="54" text-anchor="end" class="mono" font-size="13" fill="#475569">0 / 2168</text>
+    <rect x="0" y="63" width="304" height="9" rx="4.5" fill="#e2e8f0"/>
+    <rect class="bar-anim-m" x="0" y="63" width="0" height="9" rx="4.5" fill="#d97706"/>
 
-    <!-- Hard -->
-    <text x="0" y="84" class="sans" font-size="13" font-weight="600" fill="#dc2626">Hard</text>
-    <text x="240" y="84" text-anchor="end" class="mono" font-size="12" fill="#475569">0 / 1006</text>
-    <rect x="0" y="92" width="240" height="8" rx="4" fill="#e2e8f0"/>
-    <rect class="bar-anim-h" x="0" y="92" width="0" height="8" rx="4" fill="#dc2626"/>
+    <text x="0" y="95" class="sans" font-size="14" font-weight="700" fill="#dc2626">Hard</text>
+    <text x="304" y="95" text-anchor="end" class="mono" font-size="13" fill="#475569">0 / 1006</text>
+    <rect x="0" y="104" width="304" height="9" rx="4.5" fill="#e2e8f0"/>
+    <rect class="bar-anim-h" x="0" y="104" width="0" height="9" rx="4.5" fill="#dc2626"/>
   </g>
 
-  <!-- Right KPI Stack -->
-  <g transform="translate(462, 74)">
-    <rect x="0" y="0" width="190" height="32" rx="8" fill="#eef2ff" stroke="#cbd5e1" stroke-width="1"/>
-    <text x="12" y="20" class="sans" font-size="12" fill="#475569">Streak</text>
-    <text x="178" y="20" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#0f172a">0 days</text>
+  <!-- Horizontal KPI Row (big & readable on mobile) -->
+  <g transform="translate(24, 198)">
+    <rect x="0" y="0" width="148" height="36" rx="9" fill="#eef2ff" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="12" y="23" class="sans" font-size="12.5" fill="#475569">Streak</text>
+    <text x="136" y="23" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#0f172a">0d</text>
 
-    <rect x="0" y="40" width="190" height="32" rx="8" fill="#eef2ff" stroke="#cbd5e1" stroke-width="1"/>
-    <text x="12" y="60" class="sans" font-size="12" fill="#475569">Active Days</text>
-    <text x="178" y="60" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#0f172a">0</text>
+    <rect x="162" y="0" width="148" height="36" rx="9" fill="#eef2ff" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="174" y="23" class="sans" font-size="12.5" fill="#475569">Active</text>
+    <text x="298" y="23" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#0f172a">0d</text>
 
-    <rect x="0" y="80" width="190" height="32" rx="8" fill="#eef2ff" stroke="#cbd5e1" stroke-width="1"/>
-    <text x="12" y="100" class="sans" font-size="12" fill="#475569">Ranking</text>
-    <text x="178" y="100" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#0284c7">Building up</text>
+    <rect x="324" y="0" width="148" height="36" rx="9" fill="#eef2ff" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="336" y="23" class="sans" font-size="12.5" fill="#475569">Rank</text>
+    <text x="460" y="23" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#0284c7">Starting</text>
   </g>
 
   <!-- Footer -->
-  <line x1="28" y1="186" x2="652" y2="186" stroke="#cbd5e1" stroke-width="1"/>
-  <text x="28" y="205" class="mono" font-size="10.5" fill="#475569">Auto-synced every 6h · Ready for new solves</text>
-  <text x="652" y="205" text-anchor="end" class="mono" font-size="10" fill="#475569">Synced 30 Dec 2026 · 16:59 UTC</text>
+  <text x="24" y="257" class="mono" font-size="11.5" fill="#475569">Auto-synced every 6h</text>
+  <text x="496" y="257" text-anchor="end" class="mono" font-size="11" fill="#475569">30 Dec 2026 · 19:00 UTC</text>
 </svg>

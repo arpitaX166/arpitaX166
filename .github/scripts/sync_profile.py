@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Fetches live LeetCode stats (without exposing raw random username on the card)
-and live GitHub profile/repository metrics, then renders animated dark/light SVG
-cards for Arpita's GitHub profile README.
+and live GitHub profile/repository metrics, then renders mobile-friendly animated
+dark/light SVG cards for Arpita's GitHub profile README.
 """
 
 from __future__ import annotations
@@ -138,7 +138,7 @@ def get_github_data() -> dict:
             "public_repos": user.get("public_repos", len(repos)),
             "followers": user.get("followers", 0),
             "latest_repo": latest_repo,
-            "top_languages": languages[:4] or ["Java", "C++", "JavaScript"],
+            "top_languages": languages[:4] or ["Java", "Shell", "MDX"],
             "ok": True,
         }
     except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as exc:
@@ -146,13 +146,14 @@ def get_github_data() -> dict:
         return {
             "public_repos": 5,
             "followers": 0,
-            "latest_repo": "todolist_java",
-            "top_languages": ["Java", "Shell", "MDX"],
+            "latest_repo": "docs",
+            "top_languages": ["MDX", "Shell", "Java"],
             "ok": False,
         }
 
 
 def render_leetcode_svg(lc: dict, synced_at: str, dark: bool) -> str:
+    """Mobile-first compact 520x270 card with large crisp fonts and zero raw handle."""
     if dark:
         bg1, bg2 = "#0d1117", "#141b2d"
         border = "#1e293b"
@@ -176,14 +177,13 @@ def render_leetcode_svg(lc: dict, synced_at: str, dark: bool) -> str:
         easy_c, med_c, hard_c = "#059669", "#d97706", "#dc2626"
         live_c = "#059669"
 
-    r = 48
+    r = 46
     circ = 2 * math.pi * r
     pct = min(lc["total_solved"] / lc["total_questions"], 1.0)
-    # Show a subtle minimum ring arc if 0 so the graphic stays visually crisp
     vis_pct = pct if lc["total_solved"] > 0 else 0.04
     dash_target = circ * (1 - vis_pct)
 
-    bar_w = 240
+    bar_w = 304
     e_w = max(6 if lc["easy_solved"] > 0 else 0, round(bar_w * min(lc["easy_solved"] / lc["easy_total"], 1.0)))
     m_w = max(6 if lc["medium_solved"] > 0 else 0, round(bar_w * min(lc["medium_solved"] / lc["medium_total"], 1.0)))
     h_w = max(6 if lc["hard_solved"] > 0 else 0, round(bar_w * min(lc["hard_solved"] / lc["hard_total"], 1.0)))
@@ -191,17 +191,17 @@ def render_leetcode_svg(lc: dict, synced_at: str, dark: bool) -> str:
     if lc["recent"]:
         latest = lc["recent"][0]
         raw_title = latest.get("title", "")
-        if len(raw_title) > 34:
-            raw_title = raw_title[:31] + "..."
+        if len(raw_title) > 28:
+            raw_title = raw_title[:25] + "..."
         lang = latest.get("lang", "")
         footer_text = f"Latest AC: {raw_title}" + (f" ({lang})" if lang else "")
     else:
-        footer_text = "Auto-synced every 6h · Ready for new solves"
+        footer_text = "Auto-synced every 6h"
 
-    rank_str = f"#{lc['ranking']:,}" if lc["ranking"] else "Building up"
+    rank_str = f"#{lc['ranking']:,}" if lc["ranking"] else "Starting"
     pct_label = f"{pct * 100:.1f}%" if lc["total_solved"] > 0 else "LIVE"
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="680" height="220" role="img" aria-label="Arpita Pandey LeetCode Progress">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 274" width="520" height="274" role="img" aria-label="Arpita Pandey LeetCode Progress">
   <defs>
     <linearGradient id="lcBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{bg1}"/>
@@ -231,71 +231,65 @@ def render_leetcode_svg(lc: dict, synced_at: str, dark: bool) -> str:
     </style>
   </defs>
 
-  <rect x="0.75" y="0.75" width="678.5" height="218.5" rx="16" fill="url(#lcBg)" stroke="{border}" stroke-width="1.5"/>
-  <rect x="0" y="0" width="680" height="3" rx="1.5" fill="url(#lcRing)"/>
+  <rect x="0.75" y="0.75" width="518.5" height="272.5" rx="16" fill="url(#lcBg)" stroke="{border}" stroke-width="1.5"/>
+  <rect x="0" y="0" width="520" height="3.5" rx="1.75" fill="url(#lcRing)"/>
 
   <!-- Header (NO raw random LeetCode handle displayed) -->
-  <text x="28" y="38" class="sans" font-size="18" font-weight="700" fill="{text_primary}">LeetCode Progress</text>
-  <text x="195" y="38" class="sans" font-size="13" fill="{text_muted}">·  Arpita Pandey</text>
+  <text x="24" y="38" class="sans" font-size="19" font-weight="700" fill="{text_primary}">LeetCode Progress</text>
+  <rect x="404" y="18" width="92" height="28" rx="14" fill="{pill_bg}" stroke="{border}" stroke-width="1"/>
+  <circle class="live-dot" cx="422" cy="32" r="4.5" fill="{live_c}"/>
+  <text x="434" y="36.5" class="mono" font-size="11.5" font-weight="600" fill="{text_primary}">SYNCED</text>
 
-  <!-- Live Sync Badge -->
-  <rect x="524" y="19" width="130" height="26" rx="13" fill="{pill_bg}" stroke="{border}" stroke-width="1"/>
-  <circle class="live-dot" cx="541" cy="32" r="4" fill="{live_c}"/>
-  <text x="553" y="36" class="mono" font-size="10.5" fill="{text_primary}">AUTO-SYNC ON</text>
-
-  <!-- Animated Radial Ring -->
-  <g transform="translate(96, 118)">
+  <!-- Left: Animated Radial Ring -->
+  <g transform="translate(88, 122)">
     <circle cx="0" cy="0" r="{r}" fill="none" stroke="{track}" stroke-width="10"/>
     <circle class="ring-anim" cx="0" cy="0" r="{r}" fill="none" stroke="url(#lcRing)" stroke-width="10" stroke-linecap="round" transform="rotate(-90)"/>
-    <text x="0" y="4" text-anchor="middle" class="sans" font-size="28" font-weight="800" fill="{text_primary}">{lc['total_solved']}</text>
-    <text x="0" y="23" text-anchor="middle" class="mono" font-size="10.5" fill="{text_muted}">SOLVED · {pct_label}</text>
+    <text x="0" y="5" text-anchor="middle" class="sans" font-size="29" font-weight="800" fill="{text_primary}">{lc['total_solved']}</text>
+    <text x="0" y="24" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="{text_muted}">SOLVED · {pct_label}</text>
   </g>
 
-  <!-- Difficulty Bars -->
-  <g transform="translate(182, 78)">
-    <!-- Easy -->
-    <text x="0" y="12" class="sans" font-size="13" font-weight="600" fill="{easy_c}">Easy</text>
-    <text x="{bar_w}" y="12" text-anchor="end" class="mono" font-size="12" fill="{text_muted}">{lc['easy_solved']} / {lc['easy_total']}</text>
-    <rect x="0" y="20" width="{bar_w}" height="8" rx="4" fill="{track}"/>
-    <rect class="bar-anim-e" x="0" y="20" width="{e_w}" height="8" rx="4" fill="{easy_c}"/>
+  <!-- Right: Spacious Difficulty Bars -->
+  <g transform="translate(190, 74)">
+    <text x="0" y="13" class="sans" font-size="14" font-weight="700" fill="{easy_c}">Easy</text>
+    <text x="{bar_w}" y="13" text-anchor="end" class="mono" font-size="13" fill="{text_muted}">{lc['easy_solved']} / {lc['easy_total']}</text>
+    <rect x="0" y="22" width="{bar_w}" height="9" rx="4.5" fill="{track}"/>
+    <rect class="bar-anim-e" x="0" y="22" width="{e_w}" height="9" rx="4.5" fill="{easy_c}"/>
 
-    <!-- Medium -->
-    <text x="0" y="48" class="sans" font-size="13" font-weight="600" fill="{med_c}">Medium</text>
-    <text x="{bar_w}" y="48" text-anchor="end" class="mono" font-size="12" fill="{text_muted}">{lc['medium_solved']} / {lc['medium_total']}</text>
-    <rect x="0" y="56" width="{bar_w}" height="8" rx="4" fill="{track}"/>
-    <rect class="bar-anim-m" x="0" y="56" width="{m_w}" height="8" rx="4" fill="{med_c}"/>
+    <text x="0" y="54" class="sans" font-size="14" font-weight="700" fill="{med_c}">Medium</text>
+    <text x="{bar_w}" y="54" text-anchor="end" class="mono" font-size="13" fill="{text_muted}">{lc['medium_solved']} / {lc['medium_total']}</text>
+    <rect x="0" y="63" width="{bar_w}" height="9" rx="4.5" fill="{track}"/>
+    <rect class="bar-anim-m" x="0" y="63" width="{m_w}" height="9" rx="4.5" fill="{med_c}"/>
 
-    <!-- Hard -->
-    <text x="0" y="84" class="sans" font-size="13" font-weight="600" fill="{hard_c}">Hard</text>
-    <text x="{bar_w}" y="84" text-anchor="end" class="mono" font-size="12" fill="{text_muted}">{lc['hard_solved']} / {lc['hard_total']}</text>
-    <rect x="0" y="92" width="{bar_w}" height="8" rx="4" fill="{track}"/>
-    <rect class="bar-anim-h" x="0" y="92" width="{h_w}" height="8" rx="4" fill="{hard_c}"/>
+    <text x="0" y="95" class="sans" font-size="14" font-weight="700" fill="{hard_c}">Hard</text>
+    <text x="{bar_w}" y="95" text-anchor="end" class="mono" font-size="13" fill="{text_muted}">{lc['hard_solved']} / {lc['hard_total']}</text>
+    <rect x="0" y="104" width="{bar_w}" height="9" rx="4.5" fill="{track}"/>
+    <rect class="bar-anim-h" x="0" y="104" width="{h_w}" height="9" rx="4.5" fill="{hard_c}"/>
   </g>
 
-  <!-- Right KPI Stack -->
-  <g transform="translate(462, 74)">
-    <rect x="0" y="0" width="190" height="32" rx="8" fill="{pill_bg}" stroke="{border}" stroke-width="1"/>
-    <text x="12" y="20" class="sans" font-size="12" fill="{text_muted}">Streak</text>
-    <text x="178" y="20" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="{text_primary}">{lc['streak']} days</text>
+  <!-- Horizontal KPI Row (big & readable on mobile) -->
+  <g transform="translate(24, 198)">
+    <rect x="0" y="0" width="148" height="36" rx="9" fill="{pill_bg}" stroke="{border}" stroke-width="1"/>
+    <text x="12" y="23" class="sans" font-size="12.5" fill="{text_muted}">Streak</text>
+    <text x="136" y="23" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="{text_primary}">{lc['streak']}d</text>
 
-    <rect x="0" y="40" width="190" height="32" rx="8" fill="{pill_bg}" stroke="{border}" stroke-width="1"/>
-    <text x="12" y="60" class="sans" font-size="12" fill="{text_muted}">Active Days</text>
-    <text x="178" y="60" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="{text_primary}">{lc['active_days']}</text>
+    <rect x="162" y="0" width="148" height="36" rx="9" fill="{pill_bg}" stroke="{border}" stroke-width="1"/>
+    <text x="174" y="23" class="sans" font-size="12.5" fill="{text_muted}">Active</text>
+    <text x="298" y="23" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="{text_primary}">{lc['active_days']}d</text>
 
-    <rect x="0" y="80" width="190" height="32" rx="8" fill="{pill_bg}" stroke="{border}" stroke-width="1"/>
-    <text x="12" y="100" class="sans" font-size="12" fill="{text_muted}">Ranking</text>
-    <text x="178" y="100" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="{accent}">{html.escape(rank_str)}</text>
+    <rect x="324" y="0" width="148" height="36" rx="9" fill="{pill_bg}" stroke="{border}" stroke-width="1"/>
+    <text x="336" y="23" class="sans" font-size="12.5" fill="{text_muted}">Rank</text>
+    <text x="460" y="23" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="{accent}">{html.escape(rank_str)}</text>
   </g>
 
   <!-- Footer -->
-  <line x1="28" y1="186" x2="652" y2="186" stroke="{border}" stroke-width="1"/>
-  <text x="28" y="205" class="mono" font-size="10.5" fill="{text_muted}">{html.escape(footer_text)}</text>
-  <text x="652" y="205" text-anchor="end" class="mono" font-size="10" fill="{text_muted}">Synced {html.escape(synced_at)}</text>
+  <text x="24" y="257" class="mono" font-size="11.5" fill="{text_muted}">{html.escape(footer_text)}</text>
+  <text x="496" y="257" text-anchor="end" class="mono" font-size="11" fill="{text_muted}">{html.escape(synced_at)}</text>
 </svg>
 """
 
 
 def render_sde_terminal_svg(gh: dict, lc: dict, synced_at: str, dark: bool) -> str:
+    """Mobile-first compact 540x286 terminal card with larger crisp monospace text."""
     if dark:
         bg = "#0d1117"
         header_bg = "#161b22"
@@ -319,13 +313,13 @@ def render_sde_terminal_svg(gh: dict, lc: dict, synced_at: str, dark: bool) -> s
         prompt_c = "#db2777"
         bar_c = "#0284c7"
 
-    langs = ", ".join(f'"{html.escape(l)}"' for l in gh["top_languages"])
+    langs = ", ".join(f'"{html.escape(l)}"' for l in gh["top_languages"][:3])
     latest_repo = html.escape(gh["latest_repo"])
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 264" width="820" height="264" role="img" aria-label="Dynamic SDE Live Snapshot">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 286" width="540" height="286" role="img" aria-label="Dynamic SDE Live Snapshot">
   <defs>
     <clipPath id="termClip">
-      <rect width="820" height="264" rx="14"/>
+      <rect width="540" height="286" rx="14"/>
     </clipPath>
     <style>
       .mono {{ font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }}
@@ -343,44 +337,41 @@ def render_sde_terminal_svg(gh: dict, lc: dict, synced_at: str, dark: bool) -> s
   </defs>
 
   <g clip-path="url(#termClip)">
-    <rect width="820" height="264" rx="14" fill="{bg}" stroke="{border}" stroke-width="1.5"/>
-    <rect width="820" height="38" fill="{header_bg}"/>
-    <line x1="0" y1="38" x2="820" y2="38" stroke="{border}" stroke-width="1"/>
+    <rect width="540" height="286" rx="14" fill="{bg}" stroke="{border}" stroke-width="1.5"/>
+    <rect width="540" height="40" fill="{header_bg}"/>
+    <line x1="0" y1="40" x2="540" y2="40" stroke="{border}" stroke-width="1"/>
 
-    <!-- Window controls -->
-    <circle cx="22" cy="19" r="5.5" fill="#f87171"/>
-    <circle cx="40" cy="19" r="5.5" fill="#fbbf24"/>
-    <circle cx="58" cy="19" r="5.5" fill="#34d399"/>
-    <text x="410" y="23.5" text-anchor="middle" class="mono" font-size="12" fill="{muted}">arpita@vit-bhopal ~ sde-status --live</text>
+    <circle cx="22" cy="20" r="6" fill="#f87171"/>
+    <circle cx="42" cy="20" r="6" fill="#fbbf24"/>
+    <circle cx="62" cy="20" r="6" fill="#34d399"/>
+    <text x="270" y="25" text-anchor="middle" class="mono" font-size="13" fill="{muted}">sde-status --live</text>
 
-    <!-- Live pill -->
-    <circle class="live-dot" cx="742" cy="19" r="4" fill="#34d399"/>
-    <text x="754" y="23" class="mono" font-size="10.5" fill="{muted}">SYNCED</text>
+    <circle class="live-dot" cx="464" cy="20" r="4.5" fill="#34d399"/>
+    <text x="476" y="24.5" class="mono" font-size="11.5" font-weight="600" fill="{muted}">SYNCED</text>
 
-    <!-- Terminal output -->
-    <text x="26" y="68" class="mono" font-size="13" fill="{prompt_c}">$<tspan fill="{text}"> fetch-profile --role sde --format json</tspan></text>
+    <text x="22" y="70" class="mono" font-size="14" fill="{prompt_c}">$<tspan fill="{text}"> whoami --sde</tspan></text>
 
     <g class="fade-1">
-      <text x="26" y="96" class="mono" font-size="13" fill="{muted}">{{</text>
-      <text x="48" y="118" class="mono" font-size="13" fill="{key_c}">"candidate"<tspan fill="{muted}">: </tspan><tspan fill="{str_c}">"Arpita Pandey · B.Tech CSE @ VIT Bhopal"</tspan><tspan fill="{muted}">,</tspan></text>
+      <text x="22" y="96" class="mono" font-size="14" fill="{muted}">{{</text>
+      <text x="40" y="120" class="mono" font-size="14" fill="{key_c}">"name"<tspan fill="{muted}">: </tspan><tspan fill="{str_c}">"Arpita Pandey"</tspan><tspan fill="{muted}">,</tspan></text>
     </g>
 
     <g class="fade-2">
-      <text x="48" y="140" class="mono" font-size="13" fill="{key_c}">"experience"<tspan fill="{muted}">: </tspan><tspan fill="{str_c}">"Research Intern @ Negentro AI (Aug 2026)"</tspan><tspan fill="{muted}">,</tspan></text>
-      <text x="48" y="162" class="mono" font-size="13" fill="{key_c}">"core_stack"<tspan fill="{muted}">: </tspan><tspan fill="{muted}">[</tspan><tspan fill="{str_c}">"Java", "C++", "React", "Node.js", "SQL"</tspan><tspan fill="{muted}">],</tspan></text>
+      <text x="40" y="144" class="mono" font-size="14" fill="{key_c}">"intern"<tspan fill="{muted}">: </tspan><tspan fill="{str_c}">"Negentro AI (Research)"</tspan><tspan fill="{muted}">,</tspan></text>
+      <text x="40" y="168" class="mono" font-size="14" fill="{key_c}">"stack"<tspan fill="{muted}">: </tspan><tspan fill="{muted}">[</tspan><tspan fill="{str_c}">"Java","C++","React","Node"</tspan><tspan fill="{muted}">],</tspan></text>
     </g>
 
     <g class="fade-3">
-      <text x="48" y="184" class="mono" font-size="13" fill="{key_c}">"public_repos"<tspan fill="{muted}">: </tspan><tspan fill="{num_c}">{gh['public_repos']}</tspan><tspan fill="{muted}">,  </tspan><tspan fill="{key_c}">"leetcode_solved"</tspan><tspan fill="{muted}">: </tspan><tspan fill="{num_c}">{lc['total_solved']}</tspan><tspan fill="{muted}">,  </tspan><tspan fill="{key_c}">"latest_repo"</tspan><tspan fill="{muted}">: </tspan><tspan fill="{str_c}">"{latest_repo}"</tspan><tspan fill="{muted}">,</tspan></text>
+      <text x="40" y="192" class="mono" font-size="14" fill="{key_c}">"repos"<tspan fill="{muted}">: </tspan><tspan fill="{num_c}">{gh['public_repos']}</tspan><tspan fill="{muted}">,  </tspan><tspan fill="{key_c}">"leetcode"</tspan><tspan fill="{muted}">: </tspan><tspan fill="{num_c}">{lc['total_solved']}</tspan><tspan fill="{muted}">,</tspan></text>
+      <text x="40" y="216" class="mono" font-size="14" fill="{key_c}">"latest_repo"<tspan fill="{muted}">: </tspan><tspan fill="{str_c}">"{latest_repo}"</tspan><tspan fill="{muted}">,</tspan></text>
     </g>
 
     <g class="fade-4">
-      <text x="48" y="206" class="mono" font-size="13" fill="{key_c}">"repo_languages"<tspan fill="{muted}">: </tspan><tspan fill="{muted}">[</tspan><tspan fill="{str_c}">{langs}</tspan><tspan fill="{muted}">],</tspan></text>
-      <text x="48" y="228" class="mono" font-size="13" fill="{key_c}">"availability"<tspan fill="{muted}">: </tspan><tspan fill="{str_c}">"Open to SDE Internships &amp; Collaborations"</tspan></text>
+      <text x="40" y="240" class="mono" font-size="14" fill="{key_c}">"langs"<tspan fill="{muted}">: </tspan><tspan fill="{muted}">[</tspan><tspan fill="{str_c}">{langs}</tspan><tspan fill="{muted}">]</tspan></text>
     </g>
 
     <g class="fade-5">
-      <text x="26" y="250" class="mono" font-size="13" fill="{muted}">}}  <tspan fill="{bar_c}">#</tspan> updated {html.escape(synced_at)}<tspan class="blink" fill="{bar_c}"> ▋</tspan></text>
+      <text x="22" y="268" class="mono" font-size="13" fill="{muted}">}}  <tspan fill="{bar_c}">#</tspan> {html.escape(synced_at)}<tspan class="blink" fill="{bar_c}"> ▋</tspan></text>
     </g>
   </g>
 </svg>
@@ -398,7 +389,6 @@ def main() -> None:
     (OUT_DIR / "sde-terminal-dark.svg").write_text(render_sde_terminal_svg(gh, lc, synced_at, dark=True), encoding="utf-8")
     (OUT_DIR / "sde-terminal-light.svg").write_text(render_sde_terminal_svg(gh, lc, synced_at, dark=False), encoding="utf-8")
 
-    # Save raw snapshot for easy debugging/diffing
     snapshot = {
         "leetcode": {k: v for k, v in lc.items() if k != "recent"},
         "leetcode_recent_count": len(lc["recent"]),
