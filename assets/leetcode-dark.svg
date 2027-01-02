@@ -80,5 +80,5 @@
 
   <!-- Footer -->
   <text x="24" y="257" class="mono" font-size="11.5" fill="#94a3b8">Auto-synced every 6h</text>
-  <text x="496" y="257" text-anchor="end" class="mono" font-size="11" fill="#94a3b8">02 Jan 2027 · 04:10 UTC</text>
+  <text x="496" y="257" text-anchor="end" class="mono" font-size="11" fill="#94a3b8">02 Jan 2027 · 12:50 UTC</text>
 </svg>
